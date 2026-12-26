@@ -6,8 +6,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/libersurf.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/50fdf398-5d0b-4a75-a363-df0e611916fe@92.223.84.84:443?alpn=h2&amp;encryption=mlkem768x25519plus.native.0rtt.sgEaXxZAo5K4lEdwxJcvCKV5JJErotEpV7NKt2eXTCWzt7Q9m0B0i6QzHsct4aAcVKSWfcsVmipteIRUT0o-sZCN_NtXzQxCOapQ2aSCV3kcBmcupmpEirzNvuMey_I3RmWDLZYEb6vIgpIj_PRRilCYDKiKG1W8pkMjuWxRFIAP_3MwRErOiLqD91Ny1daWJJxR7vWm1nR6s5S7mDZcnCpsPCCXphcdBiAPm_URROYh4ytm_ZMHMrWFqyO-c2lptxkQpqweVFs9EleVQ9KwSbXMy0CtXGm1kjobPQLQx-GwDLdRkEsCeGowbwm2gpQ67Zh5hgnBCfXNw5Re7dlXu_G4JLNAmeutSssNyoOTvjuO6hUR9IwOh8MjUJkkZ8PLe_ak7hev11YE0CO8FPFArDvKdes9CsrFN-knygsr2FwnP6A_v_okBhUZnYO-CTi7alSF0zurdeyNwIDFBWZ76MI8WLikyiY_N4zJrxp7cxgT38nK-sgmNKGxTfxXlwpGXiCIXMA4cEFkikaY_TK-iaWqtZErZSUX69lsvRdZ03RSHEtndmrFUaI2LOCKFOF9m-WJ5EpamZmTg5WBCpOd0Mw6GcJEpsBhdTmBbwFusbiynUUNuEEjHcEt56BCa1ky0sBd4byaC_WaSfF3ySCRtSJiTbM5UUbEeuiK2dZN61vAEOchBjmMjigoF_BFQqCkD9NkNKgnjtvFTDt6AHYa6_krK9LKf-jK_meqZxUE4IWJtDM80DRQpxUBjBWnMtOGzgTNVwIFzYmm-FkxihlqvxqQJevBpYp7o5NDC7CvvkNn7vPGrecNWHm0bDGdqJqJWAUr7AQoJWzOJGB71NOHZtTI0QIgXPOB1GRiZvHFVtMf25o6gHVbrbOPNShxaxm5DwcnyMZ0pegW6XtiGVG91IKDCaIKVCF0uzsQW-zM7SaYwyNa2aM7lADBm9rA2uV42zJ6C6hIb4VJkxa-fWsunyCcdIOyEHWicIeMKExfqyKIR5hmvtJgC_txzmmoteAR5CSYqqpDFKkC5ZWdfbcpxJiHyxFBPitw92h2p7uIsigqNBHMisEiz0YUhvRqMHc3eNuqT1aVeXMM7lU9O3S3vBGFD6fGgNfNm2BE8Ss2_PIv6UU9yOkv-3QQOIFQdcOh89M0eNwGMtsq5altYzRJCLYi7AOPPwK6DPGpD6AbZ4aN4rmDBcnCpUpXkJWzAvTGqBWbz4JTtjVraJKfGUkp1jNxxRK4FMs-l5hyEuG_WagoGrWVfmiD2Xau98hq7FIdLoYIjmJlizthXHnKxPqRXurKi9S0wIG4ygk4VKeJYlC1bqkpFYFDnrepQQcrfSzEn4mdiKNiGgl1dnt9s-FMXROBvdyg4_QaFNUoc-u3Sopprwg3hWFcWHg6kSBsWmCd0Td3LzB5zbIpWfOwP5ZIlYu_i5BTbfSEsBFMOPgRnRkhU8ajpCgLwPQSnhxIG2W4Gosg1XQ3GNhRryrEhQUIZBvKSYsE1zijoCJ9v1ukkvpxpGB_v1erHCxUnpct98JP-i7Zqes69NcvtxwrO7-hTVa3kgc7WJADa7ZBHpb0dec&amp;flow=xtls-rprx-vision&amp;fp=safari&amp;host=liberfree1.gcorecdn.com&amp;path=&amp;security=tls&amp;sni=liberfree1.gcorecdn.com&amp;type=ws#@libersurf| AHS -\ud83c\uddeb\ud83c\uddf7|10.75",
-        "time": "2026-12-26 11:58:47"
+        "config": "vless:\/\/50fdf398-5d0b-4a75-a363-df0e611916fe@92.223.84.84:443?alpn=h2&amp;encryption=mlkem768x25519plus.native.0rtt.sgEaXxZAo5K4lEdwxJcvCKV5JJErotEpV7NKt2eXTCWzt7Q9m0B0i6QzHsct4aAcVKSWfcsVmipteIRUT0o-sZCN_NtXzQxCOapQ2aSCV3kcBmcupmpEirzNvuMey_I3RmWDLZYEb6vIgpIj_PRRilCYDKiKG1W8pkMjuWxRFIAP_3MwRErOiLqD91Ny1daWJJxR7vWm1nR6s5S7mDZcnCpsPCCXphcdBiAPm_URROYh4ytm_ZMHMrWFqyO-c2lptxkQpqweVFs9EleVQ9KwSbXMy0CtXGm1kjobPQLQx-GwDLdRkEsCeGowbwm2gpQ67Zh5hgnBCfXNw5Re7dlXu_G4JLNAmeutSssNyoOTvjuO6hUR9IwOh8MjUJkkZ8PLe_ak7hev11YE0CO8FPFArDvKdes9CsrFN-knygsr2FwnP6A_v_okBhUZnYO-CTi7alSF0zurdeyNwIDFBWZ76MI8WLikyiY_N4zJrxp7cxgT38nK-sgmNKGxTfxXlwpGXiCIXMA4cEFkikaY_TK-iaWqtZErZSUX69lsvRdZ03RSHEtndmrFUaI2LOCKFOF9m-WJ5EpamZmTg5WBCpOd0Mw6GcJEpsBhdTmBbwFusbiynUUNuEEjHcEt56BCa1ky0sBd4byaC_WaSfF3ySCRtSJiTbM5UUbEeuiK2dZN61vAEOchBjmMjigoF_BFQqCkD9NkNKgnjtvFTDt6AHYa6_krK9LKf-jK_meqZxUE4IWJtDM80DRQpxUBjBWnMtOGzgTNVwIFzYmm-FkxihlqvxqQJevBpYp7o5NDC7CvvkNn7vPGrecNWHm0bDGdqJqJWAUr7AQoJWzOJGB71NOHZtTI0QIgXPOB1GRiZvHFVtMf25o6gHVbrbOPNShxaxm5DwcnyMZ0pegW6XtiGVG91IKDCaIKVCF0uzsQW-zM7SaYwyNa2aM7lADBm9rA2uV42zJ6C6hIb4VJkxa-fWsunyCcdIOyEHWicIeMKExfqyKIR5hmvtJgC_txzmmoteAR5CSYqqpDFKkC5ZWdfbcpxJiHyxFBPitw92h2p7uIsigqNBHMisEiz0YUhvRqMHc3eNuqT1aVeXMM7lU9O3S3vBGFD6fGgNfNm2BE8Ss2_PIv6UU9yOkv-3QQOIFQdcOh89M0eNwGMtsq5altYzRJCLYi7AOPPwK6DPGpD6AbZ4aN4rmDBcnCpUpXkJWzAvTGqBWbz4JTtjVraJKfGUkp1jNxxRK4FMs-l5hyEuG_WagoGrWVfmiD2Xau98hq7FIdLoYIjmJlizthXHnKxPqRXurKi9S0wIG4ygk4VKeJYlC1bqkpFYFDnrepQQcrfSzEn4mdiKNiGgl1dnt9s-FMXROBvdyg4_QaFNUoc-u3Sopprwg3hWFcWHg6kSBsWmCd0Td3LzB5zbIpWfOwP5ZIlYu_i5BTbfSEsBFMOPgRnRkhU8ajpCgLwPQSnhxIG2W4Gosg1XQ3GNhRryrEhQUIZBvKSYsE1zijoCJ9v1ukkvpxpGB_v1erHCxUnpct98JP-i7Zqes69NcvtxwrO7-hTVa3kgc7WJADa7ZBHpb0dec&amp;flow=xtls-rprx-vision&amp;fp=safari&amp;host=liberfree1.gcorecdn.com&amp;path=&amp;security=tls&amp;sni=liberfree1.gcorecdn.com&amp;type=ws#@libersurf| AHS -\ud83c\uddeb\ud83c\uddf7|24.93",
+        "time": "2026-12-26 19:03:09"
     },
     {
         "channel": {
@@ -16,8 +16,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/libersurf.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/aa0d3d8e-bc87-469d-8775-27a69ece767c@88.99.95.221:443?alpn=h2&amp;encryption=mlkem768x25519plus.native.0rtt.1otu0FWyW5VO5PZCZURmW2dQ0boqroGmz4Ov4UKL-WpXUDwodtKZl-w_M0t7t2Fd66ywF2UWn7EiVHEgSlc9D_KXvYUBq6GhajPMcgnA_Fx6BeAbu0fL-ZwDFHQCzOU5b7Rq5fhzuciOdoxmVkYvr2O9SetuJ8dVAlJDt8kFGYCMV5E_OGY6QJJm2mwZTRkD2QxssmQt7VdHwNJJIEAWmWjH4_NZceE76Sp0pIdwX-qKhFoohlZ7KHxG3ame9RILt4xyVfaziLs5NEYv-Lqh9BkbLmKrIkVBQPQaI6MVlNyKZajATIl7JWZKvqlazwGHqul194qP6AilZhiT9gzDt0A-gMSTitZsVPo3AvG7eBc4LAu2ePuX_GxqdtojQCNYf0MFlhy_PKFTyEha09Wf9oqs0Kc__YtkYAZBPpALiPF9_vsnFQzLhKxR5JIhE_ORkfEn54q0DRnBn8Wn-ddKp5wQztuMxMRNQ1s-kEEXs1OLQAHK8jRNm9bOx6QIJJtb-bd4CGldBouex_oN3lYLFsvNLQWHOeEQNnvARTcQR4y53bOHLidcZfEvuRFeP3HAMKpHxtMVDwfGDhhYAfNOVkZwlTB1t4cozemlQgiGfPpQMsF3wMCYccLBDnJyv0mec0harRKlmiRBQrxF_nJMAzwOZlaGN3N3RQlKEXdXcBLLHQa_Y5urZ4kpvIZvvgFWWGOh2rDG4Ia9e7SkOtCii9QWlWA6gPoagdQ1AzZ10TGQfSoNWwVQH7k9nNO0ZyAOCCyFi6kjticyKahma3kx1MVzIhc2jxYAG9RK5Jk9tswMCEsKP1Myk5EB8JY9kachalaUa-W5DKy79bVIciGTNZGnfwQySQWNngR4EqdDBxNHMEqK8LlReNEBuJdxy4yKccxPOby94Xe55jk5UlLHmNMvulgiYSq_6oYnZrAbQ7yZ3nhl6YEFTrsfpbqm3HKLS4EQu4ccggSyE-XD6OFB7mJhW7EqaOM_Oxpp76FCaPgynRAft-qMQYNY0zRBI0KTnxC2MgAgvnEaVriEaHdz4Xke_XcKI-XG4JaDUuyh89cVKKmuZaOz16Oz_vWkJSiDVtWMd-EGqYaQehkrRtIK4keeznh9DKSElsk7ENpec9NN_qWcELtVGOAbhEgDajxAdDFrn3qMNco3exd-3Swn7ECXWyECqeiqwOaW4Iwr2doWJCEQOAenezesYSeV_8hCOTRpzvsu5vTP6lM9M-UhrhNB8kCR9fFW7tQabGc0fRc3Muxw2TcKgvXL7MW_Q1A0GSCVlKF7xEQ-ypPDzHhh7RAummcAXGVA0UUSnwI21YRJZqsqFgK1nOR9sXwnhusctoC-SIgW_8t7oYEiR4ikoyZqpXGa3_yILhmp6FpXuhcZouOuCXGzKtqGZjsOxYe46bN6R4iZkAYIo-cNN9uWjRolDDRe9uKihKrMf7aeVNhIk3jHmxkmpFZSGTdsRQyeM5UGTVOW2htMpCe9_baxioazlUlVv2PGTjAOz3qxPxSpNYllUddgXkJUHVd2yIN_l5VspUtyGolBD5xBbLi_QKuLt1-apaQfTxPkof6vnq0&amp;fp=chrome&amp;host=liberfree1.b-cdn.net&amp;path=\/&amp;pcs=092B3ECCC255BCC1AEFC10AA2E18A9D6ABDF1083EB8FE76566E9BEFDB33F501E&amp;security=tls&amp;sni=app.snapp.taxi&amp;type=ws#@libersurf| AHS -\ud83c\udde9\ud83c\uddea|124.6",
-        "time": "2026-12-26 11:58:46"
+        "config": "vless:\/\/aa0d3d8e-bc87-469d-8775-27a69ece767c@88.99.95.221:443?alpn=h2&amp;encryption=mlkem768x25519plus.native.0rtt.1otu0FWyW5VO5PZCZURmW2dQ0boqroGmz4Ov4UKL-WpXUDwodtKZl-w_M0t7t2Fd66ywF2UWn7EiVHEgSlc9D_KXvYUBq6GhajPMcgnA_Fx6BeAbu0fL-ZwDFHQCzOU5b7Rq5fhzuciOdoxmVkYvr2O9SetuJ8dVAlJDt8kFGYCMV5E_OGY6QJJm2mwZTRkD2QxssmQt7VdHwNJJIEAWmWjH4_NZceE76Sp0pIdwX-qKhFoohlZ7KHxG3ame9RILt4xyVfaziLs5NEYv-Lqh9BkbLmKrIkVBQPQaI6MVlNyKZajATIl7JWZKvqlazwGHqul194qP6AilZhiT9gzDt0A-gMSTitZsVPo3AvG7eBc4LAu2ePuX_GxqdtojQCNYf0MFlhy_PKFTyEha09Wf9oqs0Kc__YtkYAZBPpALiPF9_vsnFQzLhKxR5JIhE_ORkfEn54q0DRnBn8Wn-ddKp5wQztuMxMRNQ1s-kEEXs1OLQAHK8jRNm9bOx6QIJJtb-bd4CGldBouex_oN3lYLFsvNLQWHOeEQNnvARTcQR4y53bOHLidcZfEvuRFeP3HAMKpHxtMVDwfGDhhYAfNOVkZwlTB1t4cozemlQgiGfPpQMsF3wMCYccLBDnJyv0mec0harRKlmiRBQrxF_nJMAzwOZlaGN3N3RQlKEXdXcBLLHQa_Y5urZ4kpvIZvvgFWWGOh2rDG4Ia9e7SkOtCii9QWlWA6gPoagdQ1AzZ10TGQfSoNWwVQH7k9nNO0ZyAOCCyFi6kjticyKahma3kx1MVzIhc2jxYAG9RK5Jk9tswMCEsKP1Myk5EB8JY9kachalaUa-W5DKy79bVIciGTNZGnfwQySQWNngR4EqdDBxNHMEqK8LlReNEBuJdxy4yKccxPOby94Xe55jk5UlLHmNMvulgiYSq_6oYnZrAbQ7yZ3nhl6YEFTrsfpbqm3HKLS4EQu4ccggSyE-XD6OFB7mJhW7EqaOM_Oxpp76FCaPgynRAft-qMQYNY0zRBI0KTnxC2MgAgvnEaVriEaHdz4Xke_XcKI-XG4JaDUuyh89cVKKmuZaOz16Oz_vWkJSiDVtWMd-EGqYaQehkrRtIK4keeznh9DKSElsk7ENpec9NN_qWcELtVGOAbhEgDajxAdDFrn3qMNco3exd-3Swn7ECXWyECqeiqwOaW4Iwr2doWJCEQOAenezesYSeV_8hCOTRpzvsu5vTP6lM9M-UhrhNB8kCR9fFW7tQabGc0fRc3Muxw2TcKgvXL7MW_Q1A0GSCVlKF7xEQ-ypPDzHhh7RAummcAXGVA0UUSnwI21YRJZqsqFgK1nOR9sXwnhusctoC-SIgW_8t7oYEiR4ikoyZqpXGa3_yILhmp6FpXuhcZouOuCXGzKtqGZjsOxYe46bN6R4iZkAYIo-cNN9uWjRolDDRe9uKihKrMf7aeVNhIk3jHmxkmpFZSGTdsRQyeM5UGTVOW2htMpCe9_baxioazlUlVv2PGTjAOz3qxPxSpNYllUddgXkJUHVd2yIN_l5VspUtyGolBD5xBbLi_QKuLt1-apaQfTxPkof6vnq0&amp;fp=chrome&amp;host=liberfree1.b-cdn.net&amp;path=\/&amp;pcs=092B3ECCC255BCC1AEFC10AA2E18A9D6ABDF1083EB8FE76566E9BEFDB33F501E&amp;security=tls&amp;sni=app.snapp.taxi&amp;type=ws#@libersurf| AHS -\ud83c\udde9\ud83c\uddea|160.06",
+        "time": "2026-12-26 19:03:08"
     },
     {
         "channel": {
@@ -26,8 +26,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/free1_vpn.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQGZyZWUxX3ZwbnwgQUhTIC1cdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjh8MzkuMDMiLCJzY3kiOiJhdXRvIiwic25pIjoiNjcuMjIwLjg1LjQ2IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-        "time": "2026-12-26 11:58:17"
+        "config": "vmess:\/\/eyJhZGQiOiI4OS40NC4xOTMuNTIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiMzQ0MTcyMTAtZmRkNy00MTY4LWY5OWYtOWI2OGU4ODc0YTdkIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC83Nzg4XC9zZWNyZXQiLCJwb3J0IjoiNDQzIiwicHMiOiJAZnJlZTFfdnBufCBBSFMgLVx1ZDgzY1x1ZGRmMFx1ZDgzY1x1ZGRmZnw0NjYuMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ6aG9uZ3lhLmdsbnlobGdjLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9",
+        "time": "2026-12-26 19:02:31"
     },
     {
         "channel": {
@@ -36,8 +36,28 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/free1_vpn.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/7053cfb4-ecff-486a-8ce0-75dd2c93af91@31.57.107.198:443?security=reality&amp;encryption=none&amp;pbk=DmL9YlIMXws5PRuDhVsg383cgWfSBG9hfFOdmUQV-Tg&amp;headerType=none&amp;fp=chrome&amp;spx=\/3599c6c7275d923&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=fda41b769ee9#REALITY|@free1_vpn|\ud83c\uddf1\ud83c\uddfb|134.15",
-        "time": "2026-12-26 11:58:16"
+        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#REALITY|@free1_vpn|\ud83c\uddfa\ud83c\uddf8|9.78",
+        "time": "2026-12-26 19:02:28"
+    },
+    {
+        "channel": {
+            "username": "free1_vpn",
+            "title": "Free_VPN \u221a v2ray \u221a NapsternetV \u221a custom \u221a injector \u221a",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/free1_vpn.jpg"
+        },
+        "type": "vless",
+        "config": "vless:\/\/39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?path=\/&amp;security=none&amp;encryption=none&amp;host=uae.unixzone.us&amp;type=ws&amp;sni=uae.unixzone.us#@free1_vpn| AHS -\ud83c\udde6\ud83c\uddea|unavailable",
+        "time": "2026-12-26 19:02:28"
+    },
+    {
+        "channel": {
+            "username": "free1_vpn",
+            "title": "Free_VPN \u221a v2ray \u221a NapsternetV \u221a custom \u221a injector \u221a",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/free1_vpn.jpg"
+        },
+        "type": "vless",
+        "config": "vless:\/\/39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?path=\/&amp;security=none&amp;encryption=none&amp;host=uae.unixzone.us&amp;type=ws&amp;sni=uae.unixzone.us#@free1_vpn| AHS -\ud83c\udde6\ud83c\uddea|unavailable",
+        "time": "2026-12-26 19:02:26"
     },
     {
         "channel": {
@@ -46,8 +66,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/free1_vpn.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/7053cfb4-ecff-486a-8ce0-75dd2c93af91@31.57.107.198:443?security=reality&amp;encryption=none&amp;pbk=DmL9YlIMXws5PRuDhVsg383cgWfSBG9hfFOdmUQV-Tg&amp;headerType=none&amp;fp=chrome&amp;spx=\/3599c6c7275d923&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=fda41b769ee9#REALITY|@free1_vpn|\ud83c\uddf1\ud83c\uddfb|137.76",
-        "time": "2026-12-26 11:58:15"
+        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#REALITY|@free1_vpn|\ud83c\uddfa\ud83c\uddf8|10.58",
+        "time": "2026-12-26 19:02:26"
     },
     {
         "channel": {
@@ -56,8 +76,18 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/V2rayngninja.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/52b45d8f-3ab7-44fd-af91-321a27982584@2.56.220.2:443?encryption=none&amp;security=tls&amp;sni=promo.worldofwarships.eu&amp;alpn=h2,http\/1.1&amp;fp=firefox&amp;type=ws&amp;host=mythstore.ir&amp;path=\/ws\/?ed=2048#@V2rayngninja| AHS -\ud83c\uddf1\ud83c\uddfa|9.12",
-        "time": "2026-12-26 11:58:00"
+        "config": "vless:\/\/52b45d8f-3ab7-44fd-af91-321a27982584@2.56.220.2:443?encryption=none&amp;security=tls&amp;sni=promo.worldofwarships.eu&amp;alpn=h2,http\/1.1&amp;fp=firefox&amp;type=ws&amp;host=mythstore.ir&amp;path=\/ws\/?ed=2048#@V2rayngninja| AHS -\ud83c\uddf1\ud83c\uddfa|28.61",
+        "time": "2026-12-26 19:02:05"
+    },
+    {
+        "channel": {
+            "username": "proxy_kafee",
+            "title": "\ud83d\udc51Kafee Proxy V2Box\ud83d\udc51",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/proxy_kafee.jpg"
+        },
+        "type": "reality",
+        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=fuck.rkn&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;type=tcp&amp;headerType=none&amp;host=\/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#REALITY|@proxy_kafee|\ud83c\uddf3\ud83c\uddf1|150.81",
+        "time": "2026-12-26 19:01:51"
     },
     {
         "channel": {
@@ -66,8 +96,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/vpn_tehran.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJAdnBuX3RlaHJhbnwgQUhTIC1cdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjh8MzIuODciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-        "time": "2026-12-26 11:57:41"
+        "config": "vmess:\/\/eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJAdnBuX3RlaHJhbnwgQUhTIC1cdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjh8NjAuNjYiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+        "time": "2026-12-26 19:01:42"
     },
     {
         "channel": {
@@ -76,8 +106,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/vpn_tehran.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy5ncHRjbG91ZGFpLmNvbSIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC90cnV0aCIsInBvcnQiOiI0NDMiLCJwcyI6IkB2cG5fdGVocmFufCBBSFMgLVx1ZDgzZFx1ZGVhOXw3LjA4Iiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy5ncHRjbG91ZGFpLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9",
-        "time": "2026-12-26 11:57:41"
+        "config": "vmess:\/\/eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy5ncHRjbG91ZGFpLmNvbSIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC90cnV0aCIsInBvcnQiOiI0NDMiLCJwcyI6IkB2cG5fdGVocmFufCBBSFMgLVx1ZDgzZFx1ZGVhOXwxNC4zIiwic2N5IjoiYXV0byIsInNuaSI6Ind3dy5ncHRjbG91ZGFpLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9",
+        "time": "2026-12-26 19:01:42"
     },
     {
         "channel": {
@@ -86,8 +116,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/vpn_tehran.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiIxMDQuMjEuMy45OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiQHZwbl90ZWhyYW58IEFIUyAtXHVkODNkXHVkZWE5fDYuNzkiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=",
-        "time": "2026-12-26 11:57:41"
+        "config": "vmess:\/\/eyJhZGQiOiIxMDQuMjEuMy45OSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwiaWQiOiI4MGJlMmRlYi0zYjI3LTQ3NzUtOWJkMS03ZjJhMmI5YzI2MWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiQHZwbl90ZWhyYW58IEFIUyAtXHVkODNkXHVkZWE5fDcuNTkiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0=",
+        "time": "2026-12-26 19:01:42"
     },
     {
         "channel": {
@@ -96,8 +126,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/vpn_tehran.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/de84ebc1-b565-4036-8bdd-5e6e3612a516@144.31.5.74:443?security=reality&amp;encryption=none&amp;pbk=bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As&amp;headerType=none&amp;fp=qq&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=gmb2.khinikadze.com#REALITY|@vpn_tehran|\ud83c\uddf5\ud83c\uddf1|136.14",
-        "time": "2026-12-26 11:57:40"
+        "config": "vless:\/\/de84ebc1-b565-4036-8bdd-5e6e3612a516@144.31.5.74:443?security=reality&amp;encryption=none&amp;pbk=bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As&amp;headerType=none&amp;fp=qq&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=gmb2.khinikadze.com#REALITY|@vpn_tehran|\ud83c\uddf5\ud83c\uddf1|163.18",
+        "time": "2026-12-26 19:01:40"
     },
     {
         "channel": {
@@ -106,8 +136,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/lrnbymaa.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.7:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#REALITY|@lrnbymaa|\ud83c\uddfa\ud83c\udde6|123.99",
-        "time": "2026-12-26 11:57:37"
+        "config": "vless:\/\/652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.7:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#REALITY|@lrnbymaa|\ud83c\uddfa\ud83c\udde6|158.89",
+        "time": "2026-12-26 19:01:37"
     },
     {
         "channel": {
@@ -116,8 +146,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VmessProtocol.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/2fdf0aa3-2133-471b-a20e-c1abcf3fee74@ad3b88t.se5.h1clayd.shop:443?security=reality&amp;encryption=none&amp;pbk=9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM&amp;host=\/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=ad3b88t.se5.h1clayd.shop&amp;sid=72970fffa25bc747#REALITY|@VmessProtocol|\ud83c\uddea\ud83c\uddea|460.31",
-        "time": "2026-12-26 11:57:24"
+        "config": "vless:\/\/a5d47cbf-5cc7-4054-a4af-9db90eb080f1@se.bvps.cloud:443?security=reality&amp;encryption=none&amp;pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&amp;host=\/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=se.bvps.cloud&amp;sid=936ad79fe3e2d65a#REALITY|@VmessProtocol|\ud83c\uddf8\ud83c\uddea|163.48",
+        "time": "2026-12-26 19:01:22"
     },
     {
         "channel": {
@@ -126,8 +156,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VmessProtocol.jpg"
         },
         "type": "ss",
-        "config": "ss:\/\/YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.118:19999#@VmessProtocol| AHS -\ud83c\uddec\ud83c\udde7|99.67",
-        "time": "2026-12-26 11:57:20"
+        "config": "ss:\/\/YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.102.239.195:19999#@VmessProtocol| AHS -\ud83c\uddf7\ud83c\uddf4|171.71",
+        "time": "2026-12-26 19:01:18"
     },
     {
         "channel": {
@@ -136,8 +166,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VmessProtocol.jpg"
         },
         "type": "ss",
-        "config": "ss:\/\/YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.102.239.195:19999#@VmessProtocol| AHS -\ud83c\uddf7\ud83c\uddf4|147.54",
-        "time": "2026-12-26 11:57:20"
+        "config": "ss:\/\/YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.118:19999#@VmessProtocol| AHS -\ud83c\uddec\ud83c\udde7|138.8",
+        "time": "2026-12-26 19:01:18"
     },
     {
         "channel": {
@@ -146,8 +176,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VmessProtocol.jpg"
         },
         "type": "ss",
-        "config": "ss:\/\/Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1ekV3eTdfdkswUzc3QzJqRGhmbk52RGdNaHl2OVBNdA==@51.89.224.94:55407#@VmessProtocol| AHS -\ud83c\uddec\ud83c\udde7|106.2",
-        "time": "2026-12-26 11:57:19"
+        "config": "ss:\/\/Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1ekV3eTdfdkswUzc3QzJqRGhmbk52RGdNaHl2OVBNdA==@51.89.224.94:55407#@VmessProtocol| AHS -\ud83c\uddec\ud83c\udde7|141.76",
+        "time": "2026-12-26 19:01:17"
     },
     {
         "channel": {
@@ -156,8 +186,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/vless_vmess.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/ccbe6b7c-9264-40c4-8bc1-ef8f6205d7a4@www.speedtest.net:8443?path=\/&amp;security=tls&amp;encryption=none&amp;host=hetzner-4.access.name.ng&amp;type=ws&amp;sni=hetzner-4.access.name.ng#@vless_vmess| AHS -\ud83d\udea9|19.74",
-        "time": "2026-12-26 11:57:07"
+        "config": "vless:\/\/ccbe6b7c-9264-40c4-8bc1-ef8f6205d7a4@www.speedtest.net:8443?path=\/&amp;security=tls&amp;encryption=none&amp;host=hetzner-4.access.name.ng&amp;type=ws&amp;sni=hetzner-4.access.name.ng#@vless_vmess| AHS -\ud83d\udea9|26.52",
+        "time": "2026-12-26 19:01:00"
     },
     {
         "channel": {
@@ -166,8 +196,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2ray1_ng.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQHYycmF5MV9uZ3wgQUhTIC1cdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjh8NDIuMDkiLCJzY3kiOiJhdXRvIiwic25pIjoiNjcuMjIwLjg1LjQ2IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-        "time": "2026-12-26 11:57:05"
+        "config": "vmess:\/\/eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQHYycmF5MV9uZ3wgQUhTIC1cdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjh8NjUuNzMiLCJzY3kiOiJhdXRvIiwic25pIjoiNjcuMjIwLjg1LjQ2IiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+        "time": "2026-12-26 19:00:58"
     },
     {
         "channel": {
@@ -176,8 +206,28 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2ray1_ng.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/7053cfb4-ecff-486a-8ce0-75dd2c93af91@31.57.107.198:443?security=reality&amp;encryption=none&amp;pbk=DmL9YlIMXws5PRuDhVsg383cgWfSBG9hfFOdmUQV-Tg&amp;headerType=none&amp;fp=chrome&amp;spx=\/3599c6c7275d923&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=fda41b769ee9#REALITY|@v2ray1_ng|\ud83c\uddf1\ud83c\uddfb|137.81",
-        "time": "2026-12-26 11:57:03"
+        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#REALITY|@v2ray1_ng|\ud83c\uddf3\ud83c\uddf1|148.72",
+        "time": "2026-12-26 19:00:55"
+    },
+    {
+        "channel": {
+            "username": "v2ray1_ng",
+            "title": "V2RayNg &amp; Napsternet V",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2ray1_ng.jpg"
+        },
+        "type": "vless",
+        "config": "vless:\/\/5744e593-1cc8-48fa-b8ca-57cd494fe35b@eu02.123450908.xyz:2052?path=\/rain1226&amp;security=none&amp;encryption=none&amp;host=eu02.123450908.xyz&amp;type=ws#@v2ray1_ng| AHS -\ud83d\udea9|7.7",
+        "time": "2026-12-26 19:00:54"
+    },
+    {
+        "channel": {
+            "username": "v2ray1_ng",
+            "title": "V2RayNg &amp; Napsternet V",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2ray1_ng.jpg"
+        },
+        "type": "vless",
+        "config": "vless:\/\/40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=\/vless\/&amp;security=none&amp;encryption=none&amp;host=sc-thenetherlands1.09vpn.com&amp;type=ws#@v2ray1_ng| AHS -\ud83c\uddf3\ud83c\uddf1|182.29",
+        "time": "2026-12-26 19:00:54"
     },
     {
         "channel": {
@@ -186,8 +236,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2ray_swhil.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/95dfa5f5-d47b-4629-a4f4-6a3f0b9ab052@funnelytics.io:8443?path=\/Telegram,VPNCUSTOMIZE?ed=2480&amp;security=tls&amp;encryption=none&amp;alpn=h3,h2,http\/1.1&amp;host=join.bede.VPNCUSTOMIZE.www.speedtest.net.Powerfullserver.de&amp;fp=chrome&amp;type=ws&amp;sni=join.bede.VPNCUSTOMIZE.www.speedtest.net.Powerfullserver.de#@v2ray_swhil| AHS -\ud83c\udde6\ud83c\uddea|85.5",
-        "time": "2026-12-26 11:56:52"
+        "config": "vless:\/\/95dfa5f5-d47b-4629-a4f4-6a3f0b9ab052@funnelytics.io:8443?path=\/Telegram,VPNCUSTOMIZE?ed=2480&amp;security=tls&amp;encryption=none&amp;alpn=h3,h2,http\/1.1&amp;host=join.bede.VPNCUSTOMIZE.www.speedtest.net.Powerfullserver.de&amp;fp=chrome&amp;type=ws&amp;sni=join.bede.VPNCUSTOMIZE.www.speedtest.net.Powerfullserver.de#@v2ray_swhil| AHS -\ud83c\udde6\ud83c\uddea|12.58",
+        "time": "2026-12-26 19:00:39"
     },
     {
         "channel": {
@@ -196,8 +246,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2ray_swhil.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/telegram-id-ArV2ray@151.101.194.133:443?encryption=none&amp;security=tls&amp;sni=mio.splashthat.com&amp;alpn=h2,http\/1.1&amp;fp=chrome&amp;type=ws&amp;host=Shuow10.net&amp;path=\/telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray?ed=2048#@v2ray_swhil| AHS -\ud83c\uddfa\ud83c\uddf8|13.97",
-        "time": "2026-12-26 11:56:52"
+        "config": "vless:\/\/95dfa5f5-d47b-4629-a4f4-6a3f0b9ab052@104.17.234.128:443?path=\/Telegram,VPNCUSTOMIZE?ed=8080&amp;security=tls&amp;encryption=none&amp;alpn=h2,http\/1.1&amp;host=join.VPNCUSTOMIZE.www.speedtest.net.ovh.Powerfullserver.de&amp;fp=randomized&amp;type=ws&amp;sni=join.VPNCUSTOMIZE.www.speedtest.net.ovh.Powerfullserver.de#@v2ray_swhil| AHS -\ud83d\udea9|9.26",
+        "time": "2026-12-26 19:00:39"
     },
     {
         "channel": {
@@ -206,8 +256,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2ray_swhil.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/95dfa5f5-d47b-4629-a4f4-6a3f0b9ab052@104.17.234.128:443?path=\/Telegram,VPNCUSTOMIZE?ed=8080&amp;security=tls&amp;encryption=none&amp;alpn=h2,http\/1.1&amp;host=join.VPNCUSTOMIZE.www.speedtest.net.ovh.Powerfullserver.de&amp;fp=randomized&amp;type=ws&amp;sni=join.VPNCUSTOMIZE.www.speedtest.net.ovh.Powerfullserver.de#@v2ray_swhil| AHS -\ud83d\udea9|6.61",
-        "time": "2026-12-26 11:56:52"
+        "config": "vless:\/\/telegram-id-ArV2ray@151.101.194.133:443?encryption=none&amp;security=tls&amp;sni=mio.splashthat.com&amp;alpn=h2,http\/1.1&amp;fp=chrome&amp;type=ws&amp;host=Shuow10.net&amp;path=\/telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray?ed=2048#@v2ray_swhil| AHS -\ud83c\uddfa\ud83c\uddf8|5.99",
+        "time": "2026-12-26 19:00:39"
     },
     {
         "channel": {
@@ -216,8 +266,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/DarkVPNpro.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/3c20a16d-2001-4bf0-9b12-c1c82a2200ed@www.linuweb.ir:80?path=\/&amp;security=none&amp;encryption=none&amp;type=ws#@DarkVPNpro| AHS -\ud83c\uddee\ud83c\uddf7|406.15",
-        "time": "2026-12-26 11:56:38"
+        "config": "vless:\/\/3c20a16d-2001-4bf0-9b12-c1c82a2200ed@www.linuweb.ir:80?path=\/&amp;security=none&amp;encryption=none&amp;type=ws#@DarkVPNpro| AHS -\ud83c\uddee\ud83c\uddf7|536.4",
+        "time": "2026-12-26 19:00:22"
     },
     {
         "channel": {
@@ -226,8 +276,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/DarkVPNpro.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/9e115284-cb15-4386-a408-c2e7da4881e4@185.143.233.235:80?security=none&amp;encryption=none&amp;host=vixon.portab.org&amp;type=ws#@DarkVPNpro| AHS -\ud83c\uddee\ud83c\uddf7|110.71",
-        "time": "2026-12-26 11:56:37"
+        "config": "vless:\/\/9e115284-cb15-4386-a408-c2e7da4881e4@185.143.233.235:80?security=none&amp;encryption=none&amp;host=vixon.portab.org&amp;type=ws#@DarkVPNpro| AHS -\ud83c\uddee\ud83c\uddf7|147.6",
+        "time": "2026-12-26 19:00:21"
     },
     {
         "channel": {
@@ -236,18 +286,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/kiava.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/67a2738a-9928-4106-a814-a5ac8497a4a5@snapp.ir:80?path=\/&amp;security=none&amp;encryption=none&amp;host=ar.liarashop.ir&amp;type=ws#@kiava| AHS -\ud83c\uddee\ud83c\uddf7|322.28",
-        "time": "2026-12-26 11:56:13"
-    },
-    {
-        "channel": {
-            "username": "v2rayngvpn",
-            "title": "\u0633\u0631\u0648\u0631 \u06a9\u0627\u0646\u0641\u06cc\u06af \u06a9\u0627\u0646\u0641\u06cc\u0646\u06af \u0631\u0627\u06cc\u06af\u0627\u0646",
-            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2rayngvpn.jpg"
-        },
-        "type": "reality",
-        "config": "vless:\/\/1e8ba274-ed2a-4374-bab9-e0f4372af9a7@136.148.83.158:54813?mode=auto&amp;path=\/chi-stream&amp;security=reality&amp;encryption=none&amp;pbk=Gbc3zxPtkB-mG8CvQr5rndJbk_toc4IguHBGRQNiVlU&amp;fp=firefox&amp;type=xhttp&amp;sni=jetstoreapp.ru&amp;sid=7af038d9fc1030f4#REALITY|@v2rayngvpn|\ud83c\uddf7\ud83c\uddfa|149.08",
-        "time": "2026-12-26 11:55:55"
+        "config": "vless:\/\/67a2738a-9928-4106-a814-a5ac8497a4a5@snapp.ir:80?path=\/&amp;security=none&amp;encryption=none&amp;host=ar.liarashop.ir&amp;type=ws#@kiava| AHS -\ud83c\uddee\ud83c\uddf7|432.2",
+        "time": "2026-12-26 18:59:49"
     },
     {
         "channel": {
@@ -256,28 +296,18 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2rayngvpn.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?path=\/&amp;security=tls&amp;alpn=http\/1.1&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#@v2rayngvpn| AHS -\ud83d\udea9|6.4",
-        "time": "2026-12-26 11:55:54"
+        "config": "vless:\/\/83c0cc10-b3d8-4480-9800-4de3cdffa8fa@16.192.27.65:443?path=\/Cpanel\/Api\/Logs\/key=a9sfbeve1qauyw5o24ckz57l5yfy7g37fgtyhmr416m7jpuk7154e8759o01elo4&amp;security=tls&amp;alpn=http\/1.1&amp;encryption=none&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=aws29-7363.ir-learn.com#@v2rayngvpn| AHS -\ud83c\uddf8\ud83c\uddea|168.09",
+        "time": "2026-12-26 18:59:27"
     },
     {
         "channel": {
-            "username": "v2rayNG_Matsuri",
-            "title": "\u06a9\u0627\u0646\u0641\u06cc\u06af\u200c\u0633\u0631\u062d\u0627\u0644\u200c\u0631\u0627\u06cc\u06af\u0627\u0646V2ray",
-            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2rayNG_Matsuri.jpg"
+            "username": "v2rayngvpn",
+            "title": "\u0633\u0631\u0648\u0631 \u06a9\u0627\u0646\u0641\u06cc\u06af \u06a9\u0627\u0646\u0641\u06cc\u0646\u06af \u0631\u0627\u06cc\u06af\u0627\u0646",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2rayngvpn.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#REALITY|@v2rayNG_Matsuri|\ud83c\uddeb\ud83c\uddf7|108.88",
-        "time": "2026-12-26 11:55:53"
-    },
-    {
-        "channel": {
-            "username": "v2rayNG_Matsuri",
-            "title": "\u06a9\u0627\u0646\u0641\u06cc\u06af\u200c\u0633\u0631\u062d\u0627\u0644\u200c\u0631\u0627\u06cc\u06af\u0627\u0646V2ray",
-            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2rayNG_Matsuri.jpg"
-        },
-        "type": "vless",
-        "config": "vless:\/\/9015c509-fcfe-46b9-b417-cebac4a0273b@aws36-dec3.ir-learn.com:443?path=\/Cpanel\/Api\/Logs\/key=ai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&amp;security=tls&amp;alpn=http\/1.1&amp;encryption=none&amp;insecure=0&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=aws36-dec3.ir-learn.com#@v2rayNG_Matsuri| AHS -\ud83c\uddfa\ud83c\uddf8|110.93",
-        "time": "2026-12-26 11:55:53"
+        "config": "vless:\/\/3eebb901-0397-4880-9214-da45609212fe@93.114.56.79:60201?security=reality&amp;encryption=none&amp;pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=1f2519bb96e5589c#REALITY|@v2rayngvpn|\ud83c\udde9\ud83c\uddea|151.9",
+        "time": "2026-12-26 18:59:27"
     },
     {
         "channel": {
@@ -286,8 +316,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/prrofile_purple.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/b37f0ada-79ea-4bf6-9bfd-858e8ff7e6c4@vip.black-tuunel.shop:10443?mode=auto&amp;path=\/&amp;security=reality&amp;encryption=mlkem768x25519plus.native.0rtt.LhhKv01IvgsFlta3yDriTMmPcJRiUht3eqMLplHDY1o&amp;pbk=mdEF9IP_UQ5qCsuQsjNcbd9CdrpcGNgrZjnZu0vQYzc&amp;fp=firefox&amp;type=xhttp&amp;sni=addons.mozilla.org&amp;sid=56d15f0baa015ea9#REALITY|@prrofile_purple|\ud83c\uddee\ud83c\uddf7|222.12",
-        "time": "2026-12-26 11:55:38"
+        "config": "vless:\/\/5b518d0c-cf5f-4a7e-8ddd-7cbe2a981c44@95.215.32.62:443?security=reality&amp;encryption=none&amp;pbk=MvYOO8fQIvtwEvwXilwfhiY4Eea9qOg5tgSGo1lN8Vc&amp;headerType=none&amp;fp=chrome&amp;spx=\/&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=de6d6383#REALITY|@prrofile_purple|\ud83c\udde9\ud83c\uddea|155.44",
+        "time": "2026-12-26 18:59:04"
     },
     {
         "channel": {
@@ -296,8 +326,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/Outline_Vpn.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/97e864de-1ea1-4b12-8196-f9c98c56d2b2@66.248.205.34:443?security=reality&amp;encryption=none&amp;pbk=ubwwgSSyLXMbD4Qq9EVDcekBJTa4FjqNWEaBbZ4M23o&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=bd35a069790bc427#REALITY|@Outline_Vpn|\ud83c\uddf3\ud83c\uddf1|120.06",
-        "time": "2026-12-26 11:55:35"
+        "config": "vless:\/\/97e864de-1ea1-4b12-8196-f9c98c56d2b2@66.248.205.34:443?security=reality&amp;encryption=none&amp;pbk=ubwwgSSyLXMbD4Qq9EVDcekBJTa4FjqNWEaBbZ4M23o&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=bd35a069790bc427#REALITY|@Outline_Vpn|\ud83c\uddf3\ud83c\uddf1|147.24",
+        "time": "2026-12-26 18:58:59"
     },
     {
         "channel": {
@@ -306,8 +336,38 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VlessConfig.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.131.141:22224?encryption=none&amp;security=none&amp;type=tcp#@VlessConfig| AHS -\ud83c\uddec\ud83c\udde7|100.43",
-        "time": "2026-12-26 10:06:03"
+        "config": "vless:\/\/e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22224?encryption=none&amp;security=none&amp;type=tcp#@VlessConfig| AHS -\ud83c\uddeb\ud83c\uddf7|153.18",
+        "time": "2026-12-26 16:06:03"
+    },
+    {
+        "channel": {
+            "username": "VlessConfig",
+            "title": "Vless | Vmess | Trojan",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VlessConfig.jpg"
+        },
+        "type": "vless",
+        "config": "vless:\/\/e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.111.208:22224?encryption=none&amp;security=none&amp;type=tcp#@VlessConfig| AHS -\ud83c\uddeb\ud83c\uddf7|153.64",
+        "time": "2026-12-26 14:05:54"
+    },
+    {
+        "channel": {
+            "username": "VlessConfig",
+            "title": "Vless | Vmess | Trojan",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VlessConfig.jpg"
+        },
+        "type": "vless",
+        "config": "vless:\/\/e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.150.227:22224?encryption=none&amp;security=none&amp;type=tcp#@VlessConfig| AHS -\ud83c\uddec\ud83c\udde7|139.08",
+        "time": "2026-12-26 12:19:56"
+    },
+    {
+        "channel": {
+            "username": "v2rayNG_Matsuri",
+            "title": "\u06a9\u0627\u0646\u0641\u06cc\u06af\u200c\u0633\u0631\u062d\u0627\u0644\u200c\u0631\u0627\u06cc\u06af\u0627\u0646V2ray",
+            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2rayNG_Matsuri.jpg"
+        },
+        "type": "reality",
+        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#REALITY|@v2rayNG_Matsuri|\ud83c\uddeb\ud83c\uddf7|152.17",
+        "time": "2026-12-26 11:27:30"
     },
     {
         "channel": {
@@ -316,7 +376,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/ConfigsHUB.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBDb25maWdzSFVCfCBBSFMgLVx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOHw0NC4yIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+        "config": "vmess:\/\/eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBDb25maWdzSFVCfCBBSFMgLVx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOHw3OS4yMSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=",
         "time": "2026-12-26 03:28:31"
     },
     {
@@ -326,7 +386,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/ConfigsHUB.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.232:443?security=reality&amp;encryption=none&amp;pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&amp;headerType=none&amp;type=tcp&amp;sni=5d0319t.nl7.h1clayd.click&amp;sid=361d0dd59c70516f#REALITY|@ConfigsHUB|\ud83c\uddf3\ud83c\uddf1|109.21",
+        "config": "vless:\/\/cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.70.232:443?security=reality&amp;encryption=none&amp;pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&amp;headerType=none&amp;type=tcp&amp;sni=5d0319t.nl7.h1clayd.click&amp;sid=361d0dd59c70516f#REALITY|@ConfigsHUB|\ud83c\uddf3\ud83c\uddf1|152.8",
         "time": "2026-12-26 03:13:57"
     },
     {
@@ -336,38 +396,8 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/ConfigsHUB.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;fp=chrome&amp;type=grpc&amp;serviceName=\/grpc.reflection.v1alpha.ServerReflection\/ServerReflectionInfo\/&amp;allowInsecure=0&amp;sni=rankbackoff.cleanfoodshop.org#@ConfigsHUB| AHS -\ud83c\udde9\ud83c\uddea|119.43",
+        "config": "vless:\/\/ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;fp=chrome&amp;type=grpc&amp;serviceName=\/grpc.reflection.v1alpha.ServerReflection\/ServerReflectionInfo\/&amp;allowInsecure=0&amp;sni=rankbackoff.cleanfoodshop.org#@ConfigsHUB| AHS -\ud83c\udde9\ud83c\uddea|151.47",
         "time": "2026-12-26 03:13:53"
-    },
-    {
-        "channel": {
-            "username": "VlessConfig",
-            "title": "Vless | Vmess | Trojan",
-            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VlessConfig.jpg"
-        },
-        "type": "vless",
-        "config": "vless:\/\/e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.159.159:22224?encryption=none&amp;security=none&amp;type=tcp#@VlessConfig| AHS -\ud83c\uddeb\ud83c\uddf7|110.4",
-        "time": "2026-12-25 23:42:03"
-    },
-    {
-        "channel": {
-            "username": "proxy_kafee",
-            "title": "\ud83d\udc51Kafee Proxy V2Box\ud83d\udc51",
-            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/proxy_kafee.jpg"
-        },
-        "type": "reality",
-        "config": "vless:\/\/276bc563-7acd-4199-9e0b-d19a5ab14ba9@static1.berluno.ir:1155?security=reality&amp;encryption=none&amp;pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&amp;host=www.yahoo.com&amp;headerType=none&amp;fp=edge&amp;spx=\/example&amp;type=tcp&amp;sni=tgju.org&amp;sid=6ab3373ea7da156f#REALITY|@proxy_kafee|\ud83c\udde9\ud83c\uddea|326.04",
-        "time": "2026-12-25 22:53:53"
-    },
-    {
-        "channel": {
-            "username": "VlessConfig",
-            "title": "Vless | Vmess | Trojan",
-            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VlessConfig.jpg"
-        },
-        "type": "vless",
-        "config": "vless:\/\/e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.157.93:22224?encryption=none&amp;security=none&amp;type=tcp#@VlessConfig| AHS -\ud83c\uddeb\ud83c\uddf7|110.24",
-        "time": "2026-12-25 22:05:20"
     },
     {
         "channel": {
@@ -376,7 +406,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VmessProtocol.jpg"
         },
         "type": "trojan",
-        "config": "trojan:\/\/humanity@172.67.180.92:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=\/assignment#\ud83d\udea9|@VmessProtocol| AHS -6.53",
+        "config": "trojan:\/\/humanity@172.67.180.92:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=\/assignment#\ud83d\udea9|@VmessProtocol| AHS -7.87",
         "time": "2026-12-25 06:52:38"
     },
     {
@@ -386,7 +416,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/VmessProtocol.jpg"
         },
         "type": "trojan",
-        "config": "trojan:\/\/humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=\/assignment#\ud83d\udea9|@VmessProtocol| AHS -6.12",
+        "config": "trojan:\/\/humanity@104.18.32.47:443?security=tls&amp;sni=www.multiplydose.com&amp;type=ws&amp;host=www.multiplydose.com&amp;path=\/assignment#\ud83d\udea9|@VmessProtocol| AHS -7.07",
         "time": "2026-12-24 06:51:40"
     },
     {
@@ -396,7 +426,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/vpn_ioss.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy5ncHRjbG91ZGFpLmNvbSIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC90cnV0aCIsInBvcnQiOiI0NDMiLCJwcyI6IkB2cG5faW9zc3wgQUhTIC1cdWQ4M2RcdWRlYTl8Ni45OCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==",
+        "config": "vmess:\/\/eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy5ncHRjbG91ZGFpLmNvbSIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwibmV0Ijoid3MiLCJwYXRoIjoiXC90cnV0aCIsInBvcnQiOiI0NDMiLCJwcyI6IkB2cG5faW9zc3wgQUhTIC1cdWQ4M2RcdWRlYTl8OC40NCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==",
         "time": "2026-12-23 13:06:55"
     },
     {
@@ -406,7 +436,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/libersurf.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/aa0d3d8e-bc87-469d-8775-27a69ece767c@185.111.111.158:443?alpn=h2&amp;encryption=mlkem768x25519plus.native.0rtt.1otu0FWyW5VO5PZCZURmW2dQ0boqroGmz4Ov4UKL-WpXUDwodtKZl-w_M0t7t2Fd66ywF2UWn7EiVHEgSlc9D_KXvYUBq6GhajPMcgnA_Fx6BeAbu0fL-ZwDFHQCzOU5b7Rq5fhzuciOdoxmVkYvr2O9SetuJ8dVAlJDt8kFGYCMV5E_OGY6QJJm2mwZTRkD2QxssmQt7VdHwNJJIEAWmWjH4_NZceE76Sp0pIdwX-qKhFoohlZ7KHxG3ame9RILt4xyVfaziLs5NEYv-Lqh9BkbLmKrIkVBQPQaI6MVlNyKZajATIl7JWZKvqlazwGHqul194qP6AilZhiT9gzDt0A-gMSTitZsVPo3AvG7eBc4LAu2ePuX_GxqdtojQCNYf0MFlhy_PKFTyEha09Wf9oqs0Kc__YtkYAZBPpALiPF9_vsnFQzLhKxR5JIhE_ORkfEn54q0DRnBn8Wn-ddKp5wQztuMxMRNQ1s-kEEXs1OLQAHK8jRNm9bOx6QIJJtb-bd4CGldBouex_oN3lYLFsvNLQWHOeEQNnvARTcQR4y53bOHLidcZfEvuRFeP3HAMKpHxtMVDwfGDhhYAfNOVkZwlTB1t4cozemlQgiGfPpQMsF3wMCYccLBDnJyv0mec0harRKlmiRBQrxF_nJMAzwOZlaGN3N3RQlKEXdXcBLLHQa_Y5urZ4kpvIZvvgFWWGOh2rDG4Ia9e7SkOtCii9QWlWA6gPoagdQ1AzZ10TGQfSoNWwVQH7k9nNO0ZyAOCCyFi6kjticyKahma3kx1MVzIhc2jxYAG9RK5Jk9tswMCEsKP1Myk5EB8JY9kachalaUa-W5DKy79bVIciGTNZGnfwQySQWNngR4EqdDBxNHMEqK8LlReNEBuJdxy4yKccxPOby94Xe55jk5UlLHmNMvulgiYSq_6oYnZrAbQ7yZ3nhl6YEFTrsfpbqm3HKLS4EQu4ccggSyE-XD6OFB7mJhW7EqaOM_Oxpp76FCaPgynRAft-qMQYNY0zRBI0KTnxC2MgAgvnEaVriEaHdz4Xke_XcKI-XG4JaDUuyh89cVKKmuZaOz16Oz_vWkJSiDVtWMd-EGqYaQehkrRtIK4keeznh9DKSElsk7ENpec9NN_qWcELtVGOAbhEgDajxAdDFrn3qMNco3exd-3Swn7ECXWyECqeiqwOaW4Iwr2doWJCEQOAenezesYSeV_8hCOTRpzvsu5vTP6lM9M-UhrhNB8kCR9fFW7tQabGc0fRc3Muxw2TcKgvXL7MW_Q1A0GSCVlKF7xEQ-ypPDzHhh7RAummcAXGVA0UUSnwI21YRJZqsqFgK1nOR9sXwnhusctoC-SIgW_8t7oYEiR4ikoyZqpXGa3_yILhmp6FpXuhcZouOuCXGzKtqGZjsOxYe46bN6R4iZkAYIo-cNN9uWjRolDDRe9uKihKrMf7aeVNhIk3jHmxkmpFZSGTdsRQyeM5UGTVOW2htMpCe9_baxioazlUlVv2PGTjAOz3qxPxSpNYllUddgXkJUHVd2yIN_l5VspUtyGolBD5xBbLi_QKuLt1-apaQfTxPkof6vnq0&amp;fp=chrome&amp;host=liberfree1.b-cdn.net&amp;path=\/&amp;pcs=092B3ECCC255BCC1AEFC10AA2E18A9D6ABDF1083EB8FE76566E9BEFDB33F501E&amp;security=tls&amp;sni=app.snapp.taxi&amp;type=ws#@libersurf| AHS -\ud83c\udde9\ud83c\uddea|114.23",
+        "config": "vless:\/\/aa0d3d8e-bc87-469d-8775-27a69ece767c@185.111.111.158:443?alpn=h2&amp;encryption=mlkem768x25519plus.native.0rtt.1otu0FWyW5VO5PZCZURmW2dQ0boqroGmz4Ov4UKL-WpXUDwodtKZl-w_M0t7t2Fd66ywF2UWn7EiVHEgSlc9D_KXvYUBq6GhajPMcgnA_Fx6BeAbu0fL-ZwDFHQCzOU5b7Rq5fhzuciOdoxmVkYvr2O9SetuJ8dVAlJDt8kFGYCMV5E_OGY6QJJm2mwZTRkD2QxssmQt7VdHwNJJIEAWmWjH4_NZceE76Sp0pIdwX-qKhFoohlZ7KHxG3ame9RILt4xyVfaziLs5NEYv-Lqh9BkbLmKrIkVBQPQaI6MVlNyKZajATIl7JWZKvqlazwGHqul194qP6AilZhiT9gzDt0A-gMSTitZsVPo3AvG7eBc4LAu2ePuX_GxqdtojQCNYf0MFlhy_PKFTyEha09Wf9oqs0Kc__YtkYAZBPpALiPF9_vsnFQzLhKxR5JIhE_ORkfEn54q0DRnBn8Wn-ddKp5wQztuMxMRNQ1s-kEEXs1OLQAHK8jRNm9bOx6QIJJtb-bd4CGldBouex_oN3lYLFsvNLQWHOeEQNnvARTcQR4y53bOHLidcZfEvuRFeP3HAMKpHxtMVDwfGDhhYAfNOVkZwlTB1t4cozemlQgiGfPpQMsF3wMCYccLBDnJyv0mec0harRKlmiRBQrxF_nJMAzwOZlaGN3N3RQlKEXdXcBLLHQa_Y5urZ4kpvIZvvgFWWGOh2rDG4Ia9e7SkOtCii9QWlWA6gPoagdQ1AzZ10TGQfSoNWwVQH7k9nNO0ZyAOCCyFi6kjticyKahma3kx1MVzIhc2jxYAG9RK5Jk9tswMCEsKP1Myk5EB8JY9kachalaUa-W5DKy79bVIciGTNZGnfwQySQWNngR4EqdDBxNHMEqK8LlReNEBuJdxy4yKccxPOby94Xe55jk5UlLHmNMvulgiYSq_6oYnZrAbQ7yZ3nhl6YEFTrsfpbqm3HKLS4EQu4ccggSyE-XD6OFB7mJhW7EqaOM_Oxpp76FCaPgynRAft-qMQYNY0zRBI0KTnxC2MgAgvnEaVriEaHdz4Xke_XcKI-XG4JaDUuyh89cVKKmuZaOz16Oz_vWkJSiDVtWMd-EGqYaQehkrRtIK4keeznh9DKSElsk7ENpec9NN_qWcELtVGOAbhEgDajxAdDFrn3qMNco3exd-3Swn7ECXWyECqeiqwOaW4Iwr2doWJCEQOAenezesYSeV_8hCOTRpzvsu5vTP6lM9M-UhrhNB8kCR9fFW7tQabGc0fRc3Muxw2TcKgvXL7MW_Q1A0GSCVlKF7xEQ-ypPDzHhh7RAummcAXGVA0UUSnwI21YRJZqsqFgK1nOR9sXwnhusctoC-SIgW_8t7oYEiR4ikoyZqpXGa3_yILhmp6FpXuhcZouOuCXGzKtqGZjsOxYe46bN6R4iZkAYIo-cNN9uWjRolDDRe9uKihKrMf7aeVNhIk3jHmxkmpFZSGTdsRQyeM5UGTVOW2htMpCe9_baxioazlUlVv2PGTjAOz3qxPxSpNYllUddgXkJUHVd2yIN_l5VspUtyGolBD5xBbLi_QKuLt1-apaQfTxPkof6vnq0&amp;fp=chrome&amp;host=liberfree1.b-cdn.net&amp;path=\/&amp;pcs=092B3ECCC255BCC1AEFC10AA2E18A9D6ABDF1083EB8FE76566E9BEFDB33F501E&amp;security=tls&amp;sni=app.snapp.taxi&amp;type=ws#@libersurf| AHS -\ud83c\udde9\ud83c\uddea|157.53",
         "time": "2026-12-05 19:59:34"
     },
     {
@@ -416,7 +446,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/proxystore11.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.86:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;host=\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#REALITY|@proxystore11|\ud83c\uddf3\ud83c\uddf1|112.44",
+        "config": "vless:\/\/48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.86:23576?security=reality&amp;encryption=none&amp;pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&amp;host=\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=fuck.rkn&amp;sid=01#REALITY|@proxystore11|\ud83c\uddf3\ud83c\uddf1|158.98",
         "time": "2026-10-30 11:15:51"
     },
     {
@@ -426,7 +456,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/proxystore11.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/f9a9aa1f-75fb-4490-9155-85567af7a0ff@wwww.qarvian.ir:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&amp;path=\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&amp;type=ws&amp;allowInsecure=0&amp;sni=cdn.akamai.steamstatic.com#@proxystore11| AHS -\ud83c\uddfa\ud83c\uddf8|10.82",
+        "config": "vless:\/\/f9a9aa1f-75fb-4490-9155-85567af7a0ff@wwww.qarvian.ir:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&amp;path=\/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&amp;type=ws&amp;allowInsecure=0&amp;sni=cdn.akamai.steamstatic.com#@proxystore11| AHS -\ud83c\uddfa\ud83c\uddf8|175.87",
         "time": "2026-10-27 18:32:04"
     },
     {
@@ -436,7 +466,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/proxystore11.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/f9a9aa1f-75fb-4490-9155-85567af7a0ff@199.232.78.160:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&amp;path=\/?Telegram---DailyConfigs---DailyConfigs---DailyConfigs---DailyConfigs&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&amp;type=ws&amp;allowInsecure=0&amp;sni=firefox.com#@proxystore11| AHS -\ud83c\uddfa\ud83c\uddf8|11.99",
+        "config": "vless:\/\/f9a9aa1f-75fb-4490-9155-85567af7a0ff@199.232.78.160:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&amp;path=\/?Telegram---DailyConfigs---DailyConfigs---DailyConfigs---DailyConfigs&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&amp;type=ws&amp;allowInsecure=0&amp;sni=firefox.com#@proxystore11| AHS -\ud83c\uddfa\ud83c\uddf8|5.52",
         "time": "2026-10-27 08:09:54"
     },
     {
@@ -446,17 +476,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/free4allVPN.jpg"
         },
         "type": "ss",
-        "config": "ss:\/\/Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#@free4allVPN| AHS -\ud83c\uddec\ud83c\udde7|122.66",
-        "time": "2025-12-21 16:47:30"
-    },
-    {
-        "channel": {
-            "username": "free4allVPN",
-            "title": "Shadowsocks Outline Vmess Vless Open VPN",
-            "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/free4allVPN.jpg"
-        },
-        "type": "ss",
-        "config": "ss:\/\/YWVzLTEyOC1nY206c2hhZG93c29ja3M3@141.98.101.182:443#@free4allVPN| AHS -\ud83c\uddec\ud83c\udde7|101.95",
+        "config": "ss:\/\/YWVzLTEyOC1nY206c2hhZG93c29ja3M3@141.98.101.182:443#@free4allVPN| AHS -\ud83c\uddec\ud83c\udde7|144.03",
         "time": "2025-12-21 16:47:09"
     },
     {
@@ -466,7 +486,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/ovpn2.jpg"
         },
         "type": "trojan",
-        "config": "trojan:\/\/dQDQCtns4R@162.159.138.232:443?security=tls&amp;sni=fadaei.movieland.top&amp;type=ws&amp;path=static34528&amp;host=fadaei.movieland.top#\ud83c\uddfa\ud83c\uddf8|@ovpn2| AHS -6.38",
+        "config": "trojan:\/\/dQDQCtns4R@162.159.138.232:443?security=tls&amp;sni=fadaei.movieland.top&amp;type=ws&amp;path=static34528&amp;host=fadaei.movieland.top#\ud83c\uddfa\ud83c\uddf8|@ovpn2| AHS -7.62",
         "time": "2024-01-28 13:54:21"
     },
     {
@@ -476,7 +496,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/ovpn2.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/fedc279b-ccb3-4205-bb47-31ac79ae4e7a@162.159.138.232:443?security=tls&amp;sni=jenaei.movieland.top&amp;type=grpc&amp;serviceName=static43498&amp;encryption=none#@ovpn2| AHS -\ud83c\uddfa\ud83c\uddf8|6.09",
+        "config": "vless:\/\/fedc279b-ccb3-4205-bb47-31ac79ae4e7a@162.159.138.232:443?security=tls&amp;sni=jenaei.movieland.top&amp;type=grpc&amp;serviceName=static43498&amp;encryption=none#@ovpn2| AHS -\ud83c\uddfa\ud83c\uddf8|7.63",
         "time": "2024-01-28 13:38:18"
     },
     {
@@ -486,7 +506,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/ovpn2.jpg"
         },
         "type": "vless",
-        "config": "vless:\/\/b98edf3e-77ab-457d-9228-4b7a3cfb5ac0@de.melov2ray.shop:443?path=\/melov2ray&amp;security=tls&amp;encryption=none&amp;alpn=h2,http\/1.1&amp;fp=chrome&amp;type=ws&amp;sni=De.Melov2ray.Shop#@ovpn2| AHS -\ud83c\udde6\ud83c\uddfa|112.18",
+        "config": "vless:\/\/b98edf3e-77ab-457d-9228-4b7a3cfb5ac0@de.melov2ray.shop:443?path=\/melov2ray&amp;security=tls&amp;encryption=none&amp;alpn=h2,http\/1.1&amp;fp=chrome&amp;type=ws&amp;sni=De.Melov2ray.Shop#@ovpn2| AHS -\ud83c\udde6\ud83c\uddfa|93.7",
         "time": "2024-01-03 19:49:41"
     },
     {
@@ -496,7 +516,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/internet4iran.jpg"
         },
         "type": "reality",
-        "config": "vless:\/\/418e0595-b419-4fc3-85c0-7980b90dab3b@88.99.121.221:443?flow=xtls-rprx-vision&amp;type=tcp&amp;headerType=none&amp;security=reality&amp;fp=random&amp;sni=www.openoffice.org&amp;pbk=b0DWGZOa5BHQWCcvTAC-ELSa8d1065zX1eefzPigQiY&amp;sid=4c9dbb0cb1f36dab#REALITY|@internet4iran|\ud83c\udde9\ud83c\uddea|125.42",
+        "config": "vless:\/\/418e0595-b419-4fc3-85c0-7980b90dab3b@88.99.121.221:443?flow=xtls-rprx-vision&amp;type=tcp&amp;headerType=none&amp;security=reality&amp;fp=random&amp;sni=www.openoffice.org&amp;pbk=b0DWGZOa5BHQWCcvTAC-ELSa8d1065zX1eefzPigQiY&amp;sid=4c9dbb0cb1f36dab#REALITY|@internet4iran|\ud83c\udde9\ud83c\uddea|152.79",
         "time": "2023-08-15 01:19:07"
     },
     {
@@ -506,7 +526,7 @@
             "logo": "https:\/\/raw.githubusercontent.com\/alihusains\/v2gram\/main\/modules\/channels\/v2rayvmess.jpg"
         },
         "type": "vmess",
-        "config": "vmess:\/\/eyJhZGQiOiJpZC1sYi52aGF4Lm5ldCIsImFpZCI6IjAiLCJob3N0Ijoiem9vbS51cyIsImlkIjoiNmZlYTE2NDktNDI1Yi00MDkyLWJmNTMtMjk3OTIxNTJjOTI1IiwibmV0Ijoid3MiLCJwYXRoIjoiXC9zc2hraXRcL0Fyc2hhbTg1MjMxXC82MzQ3ZDA4MDIyYjkxXC8iLCJwb3J0IjoiODAiLCJwcyI6IkB2MnJheXZtZXNzfCBBSFMgLVx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOHw3LjA3Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiJ9",
+        "config": "vmess:\/\/eyJhZGQiOiJpZC1sYi52aGF4Lm5ldCIsImFpZCI6IjAiLCJob3N0Ijoiem9vbS51cyIsImlkIjoiNmZlYTE2NDktNDI1Yi00MDkyLWJmNTMtMjk3OTIxNTJjOTI1IiwibmV0Ijoid3MiLCJwYXRoIjoiXC9zc2hraXRcL0Fyc2hhbTg1MjMxXC82MzQ3ZDA4MDIyYjkxXC8iLCJwb3J0IjoiODAiLCJwcyI6IkB2MnJheXZtZXNzfCBBSFMgLVx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOHw4LjQ0Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiJ9",
         "time": "2022-10-23 01:29:45"
     }
 ]
